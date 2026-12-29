@@ -1,0 +1,3 @@
+![Snowy winter night pixel-art computer lab: sleeping Lulu the axolotl, Clawd, Qwen the capybara, and Wilbur the duck around a desktop monitor showing otel-desktop-viewer Traces next to a steaming Cat Dad mug while snow falls outside past Luna and twin sparks.](assets/winter-lab-banner.png)
+
+I build open-source observability and developer tools, including [otel-desktop-viewer](https://github.com/CtrlSpice/otel-desktop-viewer) for inspecting OpenTelemetry traces, metrics, and logs locally. More of my work is on [ctrlspice.codes](https://ctrlspice.codes), and you can reach me at [mila@ctrlspice.codes](mailto:mila@ctrlspice.codes) or [@ctrlspice.bsky.social](https://bsky.app/profile/ctrlspice.bsky.social).
